@@ -37,29 +37,6 @@ A React Native mobile application built with Expo. This project extends the Part
 - Internet connection for the first dependency installation
 - Android emulator, Expo Go on an Android phone, or another supported Expo development target
 
-## Run the application in Visual Studio Code
-
-1. Extract the ZIP file.
-2. Open Visual Studio Code.
-3. Select **File > Open Folder**.
-4. Open the extracted `chefs_menu_manager` folder. Open the folder that contains `package.json`, not its parent folder.
-5. Select **Terminal > New Terminal**.
-6. Run:
-
-   ```bash
-   npm install
-   ```
-
-7. After installation finishes, run:
-
-   ```bash
-   npx expo start
-   ```
-
-8. To open the app on a configured Android emulator, press `a` in the terminal running Expo.
-9. To use Expo Go on a phone, open Expo Go and scan the QR code shown by Expo. The phone and computer should be on the same network, unless you use an Expo-supported tunnel connection.
-
-If the emulator does not open, start the Android emulator first, wait until its home screen appears, then return to the Expo terminal and press `a`.
 
 ## Testing checklist
 
@@ -96,32 +73,5 @@ Menu items are held in application state while the app is running. They are not 
 - Improved layout consistency, accessibility labels and keyboard handling.
 - Organised repeated visual styling in a central StyleSheet.
 
-## Suggested video demonstration (5–8 minutes)
 
-Record your screen while the app is running. Demonstrate these actions in order:
 
-1. Introduce the Chef's Menu Manager and explain that it is the Part 3 version.
-2. Add at least three menu items, using a different course for each.
-3. Edit one item's name, description or price and save the changes.
-4. Delete one item and show the updated menu.
-5. Search for a dish by name.
-6. Filter by Starter, Main Course and Dessert.
-7. Clear the search and filter to show the full menu.
-8. Show the total item count, average price and course counts.
-9. Demonstrate validation by attempting to save an empty form or an invalid price.
-10. Briefly explain the improvements made since Part 2.
-
-Upload the recording to YouTube as **Unlisted**. Copy the video link and include it in your submission.
-
-## Final submission checklist
-
-- [ ] The app starts successfully.
-- [ ] Add, edit, update and delete work.
-- [ ] Search and course filters work.
-- [ ] Clear Search & Filter works.
-- [ ] All menu statistics update correctly.
-- [ ] Validation and user feedback work.
-- [ ] The GitHub repository contains the latest project files.
-- [ ] This README and the change log are included.
-- [ ] The unlisted YouTube demonstration is uploaded.
-- [ ] The YouTube link is included in the submission.
